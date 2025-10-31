@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section id="home" className="relative pt-24 md:pt-28">
       <div className="absolute inset-0">
-        <Spline scene="https://prod.spline.design/VJLoxp84lCdVfdZu/scene.splinecode" style={{ width: '100%', height: '100%' }} />
+        <Spline scene="https://prod.spline.design/igThmltzmqv5hkWo/scene.splinecode" style={{ width: '100%', height: '100%' }} />
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(0,0,0,0)_0%,rgba(0,0,0,0.25)_40%,rgba(0,0,0,0.6)_70%,rgba(0,0,0,0.9)_100%)]" />
       </div>
 

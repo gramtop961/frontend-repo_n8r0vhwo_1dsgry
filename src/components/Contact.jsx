@@ -9,7 +9,6 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // For now, simulate a submission success
     setStatus('Thanks! Your message has been sent.');
     setName('');
     setEmail('');
@@ -18,7 +17,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="relative py-24">
-      <div className="absolute inset-0 -z-0 bg-[radial-gradient(300px_250px_at_10%_80%,rgba(16,185,129,0.15),transparent_60%),radial-gradient(300px_250px_at_90%_20%,rgba(236,72,153,0.12),transparent_60%)]" />
+      <div className="absolute inset-0 z-0 bg-[radial-gradient(300px_250px_at_10%_80%,rgba(16,185,129,0.15),transparent_60%),radial-gradient(300px_250px_at_90%_20%,rgba(236,72,153,0.12),transparent_60%)]" />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
           <h2 className="text-3xl md:text-4xl font-semibold tracking-tight">Let’s work together</h2>
